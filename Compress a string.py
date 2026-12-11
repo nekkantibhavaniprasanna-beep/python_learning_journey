@@ -9,7 +9,6 @@ for i in range(1, len(s)):
     else:
         result += s[i-1] + str(count)
         count = 1
-
 result += s[-1] + str(count)
 print(result)
 # a3b2c4
